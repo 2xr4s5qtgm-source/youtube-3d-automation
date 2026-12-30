@@ -1,0 +1,12 @@
+{
+  "channel_theme": "cinematic mystery stories",
+  "duration_seconds": 18,
+  "fps": 12,
+  "resolution_x": 720,
+  "resolution_y": 1280,
+  "schedule_days_ahead": 1,
+  "visibility": "private",
+  "category_id": "24",
+  "language": "en",
+  "max_story_words": 95
+}
